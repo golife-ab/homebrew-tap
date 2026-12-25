@@ -7,7 +7,7 @@ cask "morganizer" do
   desc "Upgrade your MacBook notch with media, system vitals, file shelf, and clipboard history"
   homepage "https://golife.se/morganizer"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Morganizer.app"
 
