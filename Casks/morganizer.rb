@@ -1,6 +1,6 @@
 cask "morganizer" do
-  version "0.2.1"
-  sha256 "3c5522b96dee7fd820c80fe8cddd7a14cf0054b83819be6668a01444348331a6"
+  version "0.3.0"
+  sha256 "4ceb3051e02db8b41fcf902f4a1001b0e1d5631735297b57febbe4cb428b9f28"
 
   url "https://github.com/golife-ab/morganizer/releases/download/v#{version}/Morganizer.dmg"
   name "Morganizer"
